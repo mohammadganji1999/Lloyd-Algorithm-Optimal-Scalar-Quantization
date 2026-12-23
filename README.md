@@ -37,3 +37,7 @@ Open the `.mlapp` file in MATLAB App Designer and run the application.
 
 ## Purpose
 This project demonstrates the practical implementation of optimal scalar quantization and the Lloyd algorithm through an interactive MATLAB application.
+
+
+<img width="792" height="629" alt="image" src="https://github.com/user-attachments/assets/950dbe5f-db5d-4e47-9c2f-929caf5eb9d4" />
+
